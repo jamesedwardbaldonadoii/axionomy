@@ -1,4 +1,4 @@
-c# Privacy Policy for Axiomony — Smart Budget & Expense Management
+Privacy Policy for Axiomony — Smart Budget & Expense Management
 
 **Effective Date:** [Insert Date]
 
