@@ -1,6 +1,6 @@
 Privacy Policy for Axiomony — Smart Budget & Expense Management
 
-**Effective Date:** [Insert Date]
+**Effective Date:** March 20, 2026
 
 Axiomony (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.
 
@@ -100,4 +100,4 @@ We may update this Privacy Policy from time to time. Updates will be posted on t
 
 If you have any questions or concerns about this Privacy Policy, you can contact us at:
 
-**Email:** [your email here]
+**Email:** teefaybgaming@gmail.com
